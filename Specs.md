@@ -1,0 +1,1 @@
+A place to define contracts and interfaces
